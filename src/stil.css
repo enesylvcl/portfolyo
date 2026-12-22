@@ -63,7 +63,7 @@ main > section { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .giris-ic { position: relative; max-width: 1120px; margin: 0 auto; width: 100%; padding: 0 24px; display: grid; grid-template-columns: 1fr 340px; gap: 48px; align-items: center; }
 .giris-foto { position: relative; }
 .giris-foto img, .giris-foto .foto-yer { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; display: block; position: relative; z-index: 1; }
-.giris-foto::after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1.5px solid var(--vurgu); border-radius: 24px; opacity: 0.6; }   /* arkada kaydırılmış turkuaz çerçeve */
+.giris-foto::after { content: ""; position: absolute; inset: -8px; border: 1.5px solid var(--vurgu); border-radius: 30px; opacity: 0.6; }   /* fotoğrafı her yandan eşit saran turkuaz çerçeve */
 .konum { color: var(--vurgu); font-size: 14px; margin-bottom: 18px; letter-spacing: 0.5px; }
 .giris h1 { font-size: clamp(42px, 7vw, 84px); letter-spacing: -2px; font-weight: 800; }
 .rol { font-size: clamp(16px, 2vw, 20px); color: var(--vurgu); margin: 14px 0 20px; font-weight: 500; }
