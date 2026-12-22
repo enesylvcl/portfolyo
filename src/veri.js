@@ -8,7 +8,7 @@ export const kisi = {                                     // dile göre değişm
   cv: "/cv.pdf",                                          // public/cv.pdf koyunca "CV indir" çalışır
   github: "https://github.com/enesylvcl",                 // GitHub profili
   linkedin: "https://www.linkedin.com/in/ugurenesyalvacli", // LinkedIn profili
-  eposta: "",                                             // e-posta adresini buraya kendin yaz; boşsa gösterilmez
+  eposta: "yalvaclienes@gmail.com",                      // iletişim e-postası
   formAdresi: "",                                         // [DOLDUR] Formspree adresi; boşsa form e-posta uygulamasını açar
 };
 
