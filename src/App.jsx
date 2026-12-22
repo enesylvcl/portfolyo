@@ -264,7 +264,12 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="alt-bilgi">© {new Date().getFullYear()} {kisi.ad} · {t.altBilgi}</footer>
+      <footer className="alt-bilgi">
+        © {new Date().getFullYear()} {kisi.ad} · {t.altBilgi}
+        <div className="anma">                                    {/* dedemin anısına küçük satır */}
+          <span className="anma-cizgi" /> <span className="anma-yazi">{t.anma}</span> <span className="anma-cizgi" />
+        </div>
+      </footer>
 
       {acikProje && <ProjeDetay proje={t.projeler.find((p) => p.id === acikProje)} t={t} kapat={() => setAcikProje(null)} />}   {/* detay penceresi */}
     </>

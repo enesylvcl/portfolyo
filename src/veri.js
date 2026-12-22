@@ -3,7 +3,7 @@
 
 export const kisi = {                                     // dile göre değişmeyen bilgiler
   ad: "Uğur Enes Yalvaçlı",                               // tam ad
-  basHarfler: "UE",                                       // fotoğraf yoksa gösterilen baş harfler
+  basHarfler: "UEY",                                       // fotoğraf yoksa gösterilen baş harfler
   foto: "/foto.jpg",                                      // public/foto.jpg koyunca görünür
   cv: "/cv.pdf",                                          // public/cv.pdf koyunca "CV indir" çalışır
   github: "https://github.com/enesylvcl",                 // GitHub profili
@@ -124,6 +124,7 @@ export const metin = {
     iletisimYazi: "Staj, part-time iş ya da bir proje fikri için yazabilirsin.",
     form: { ad: "Adın", eposta: "E-posta adresin", mesaj: "Mesajın", gonder: "Gönder", tamam: "Mesajın iletildi, teşekkürler!", hata: "Gönderilemedi, lütfen tekrar dene." },
     altBilgi: "React ile yapıldı",
+    anma: "Rahmetli dedem İsmet'in güzel hatırasına",   // sayfanın en altındaki anma satırı
   },
 
   en: {
@@ -237,5 +238,6 @@ export const metin = {
     iletisimYazi: "Reach out about internships, part-time roles or a project idea.",
     form: { ad: "Your name", eposta: "Your email", mesaj: "Your message", gonder: "Send", tamam: "Message sent, thank you!", hata: "Couldn't send, please try again." },
     altBilgi: "Built with React",
+    anma: "In loving memory of my grandfather İsmet",
   },
 };

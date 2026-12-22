@@ -167,6 +167,9 @@ main > section { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .form-not { color: var(--vurgu); font-size: 14px; }
 .form-not.hata { color: #f87171; }
 .alt-bilgi { text-align: center; color: var(--soluk); font-size: 13px; padding: 80px 24px 32px; }
+.anma { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 18px; }
+.anma-yazi { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 14px; color: var(--soluk); letter-spacing: 0.3px; }   /* sade, ağırbaşlı yazı */
+.anma-cizgi { width: 36px; height: 1px; background: var(--vurgu); opacity: 0.5; }   /* iki yanda ince turkuaz çizgi */
 
 /* ---- BELİRME ANİMASYONU: kaydırınca hafifçe yukarı kayarak görünür ---- */
 .belir { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
