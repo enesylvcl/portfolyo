@@ -16,7 +16,7 @@ export const metin = {
   tr: {
     menu: { hakkimda: "Hakkımda", projeler: "Projeler", deneyim: "Deneyim", sertifika: "Sertifikalar", simdi: "Şu an", gezi: "Gezdiklerim", iletisim: "İletişim" },
     rol: "Bilgisayar Mühendisliği Öğrencisi · Backend & Yapay Zekâ",      // isim altındaki satır
-    giris: "Java ve Spring Boot ile backend geliştiriyor, havacılıktaki gerçek problemlere veriyle çözüm arıyorum.",
+    giris: "Java ve Python ile backend ve yapay zekâ projeleri geliştiriyorum. Gerçek bir problemi alıp anlaşılır, çalışan bir çözüme dönüştürmeyi seviyorum.",
     dugmeProje: "Projelerimi gör",
     dugmeCv: "CV indir",
     konum: "İstanbul, Türkiye",
@@ -129,7 +129,7 @@ export const metin = {
   en: {
     menu: { hakkimda: "About", projeler: "Projects", deneyim: "Experience", sertifika: "Certificates", simdi: "Now", gezi: "Travels", iletisim: "Contact" },
     rol: "Computer Engineering Student · Backend & AI",
-    giris: "I build backends with Java and Spring Boot and look for data-driven solutions to real problems in aviation.",
+    giris: "I build backend and AI projects with Java and Python. I enjoy taking a real problem and turning it into a clear, working solution.",
     dugmeProje: "See my projects",
     dugmeCv: "Download CV",
     konum: "Istanbul, Türkiye",

@@ -122,12 +122,12 @@ export default function App() {
       </header>
 
       <main>
-        {/* GİRİŞ: isim + arkada yavaşça uçan küçük uçak ve kesik çizgili rota */}
+        {/* GİRİŞ: isim + arkada kesik çizgili yol üzerinde yavaşça ilerleyen küçük nokta */}
         <section className="giris">
           <svg className="rota" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
             <path id="rotaYolu" d="M -20 340 C 300 60, 800 40, 1220 220" />  {/* kesik çizgili yay */}
             <g className="ucak">
-              <path d="M -9 0 L 9 0 M 0 -7 L 3 0 L 0 7 M -8 -3 L -6 0 L -8 3" />  {/* sade uçak simgesi */}
+              <circle r="4" />  {/* yol üzerinde ilerleyen nokta */}
               <animateMotion dur="26s" repeatCount="indefinite" rotate="auto">
                 <mpath href="#rotaYolu" />
               </animateMotion>

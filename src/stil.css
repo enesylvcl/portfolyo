@@ -59,7 +59,7 @@ main > section { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .giris { position: relative; min-height: calc(100vh - 67px); display: flex; align-items: center; max-width: none !important; overflow: hidden; }
 .rota { position: absolute; inset: 0; width: 100%; height: 100%; }
 .rota path#rotaYolu { fill: none; stroke: var(--vurgu); stroke-width: 1.4; stroke-dasharray: 6 10; opacity: 0.35; }  /* kesik çizgi */
-.ucak path { fill: none; stroke: var(--vurgu); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ucak circle { fill: var(--vurgu); filter: drop-shadow(0 0 6px var(--vurgu)); }   /* parlayan nokta */
 .giris-ic { position: relative; max-width: 1120px; margin: 0 auto; width: 100%; padding: 0 24px; display: grid; grid-template-columns: 1fr 340px; gap: 48px; align-items: center; }
 .giris-foto { position: relative; }
 .giris-foto img, .giris-foto .foto-yer { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; display: block; position: relative; z-index: 1; }
