@@ -60,7 +60,10 @@ main > section { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .rota { position: absolute; inset: 0; width: 100%; height: 100%; }
 .rota path#rotaYolu { fill: none; stroke: var(--vurgu); stroke-width: 1.4; stroke-dasharray: 6 10; opacity: 0.35; }  /* kesik çizgi */
 .ucak path { fill: none; stroke: var(--vurgu); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.giris-ic { position: relative; max-width: 1120px; margin: 0 auto; width: 100%; padding: 0 24px; }
+.giris-ic { position: relative; max-width: 1120px; margin: 0 auto; width: 100%; padding: 0 24px; display: grid; grid-template-columns: 1fr 340px; gap: 48px; align-items: center; }
+.giris-foto { position: relative; }
+.giris-foto img, .giris-foto .foto-yer { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; display: block; position: relative; z-index: 1; }
+.giris-foto::after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1.5px solid var(--vurgu); border-radius: 24px; opacity: 0.6; }   /* arkada kaydırılmış turkuaz çerçeve */
 .konum { color: var(--vurgu); font-size: 14px; margin-bottom: 18px; letter-spacing: 0.5px; }
 .giris h1 { font-size: clamp(42px, 7vw, 84px); letter-spacing: -2px; font-weight: 800; }
 .rol { font-size: clamp(16px, 2vw, 20px); color: var(--vurgu); margin: 14px 0 20px; font-weight: 500; }
@@ -88,7 +91,7 @@ main > section { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .etiket.kucuk { font-size: 12.5px; padding: 3px 11px; }
 
 /* Hakkımda */
-.hakkimda { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; }
+.hakkimda { max-width: 760px; }
 .foto img, .foto-yer { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; display: block; }
 .foto-yer { display: grid; place-items: center; font-size: 64px; font-weight: 800; color: #fff; background: linear-gradient(150deg, #0f766e, #1e3a8a); }
 .foto { position: relative; }
@@ -178,7 +181,10 @@ main > section { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 @media (max-width: 900px) {
   .menu { display: none; }                                      /* dar ekranda menü gizli, bölümler kaydırılarak gezilir */
   .ayarlar { margin-left: auto; }
-  .hakkimda, .iletisim { grid-template-columns: 1fr; }
+  .iletisim { grid-template-columns: 1fr; }
+  .giris-ic { grid-template-columns: 1fr; gap: 28px; }
+  .giris-foto { max-width: 260px; order: -1; }   /* telefonda fotoğraf yazının üstünde */
+  .giris { min-height: auto; padding: 48px 0 24px; }
   .foto { max-width: 300px; }
   .araclar { grid-template-columns: repeat(2, 1fr); }
   .projeler, .simdi { grid-template-columns: 1fr; }

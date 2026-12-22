@@ -134,6 +134,7 @@ export default function App() {
             </g>
           </svg>
           <div className="giris-ic">
+           <div className="giris-yazi-blok">
             <div className="konum">● {t.konum}</div>
             <h1>{kisi.ad}</h1>
             <div className="rol">{t.rol}</div>
@@ -141,6 +142,10 @@ export default function App() {
             <div className="dugmeler">
               <a className="dugme ana-dugme" href="#projeler">{t.dugmeProje} →</a>
               <a className="dugme" href={kisi.cv} download>{t.dugmeCv} ↓</a>
+            </div>
+           </div>
+            <div className="giris-foto">                         {/* giriş ekranındaki fotoğraf */}
+              {fotoVar ? <img src={kisi.foto} alt={kisi.ad} onError={() => setFotoVar(false)} /> : <div className="foto-yer">{kisi.basHarfler}</div>}
             </div>
           </div>
         </section>
@@ -153,9 +158,6 @@ export default function App() {
               {t.hakkimda.map((p, i) => <p key={i} className="paragraf">{p}</p>)}
               <h4 className="kucuk-baslik">{t.ilgiBaslik}</h4>
               <div className="etiketler">{t.ilgiler.map((x) => <span key={x} className="etiket">{x}</span>)}</div>
-            </div>
-            <div className="foto belir">
-              {fotoVar ? <img src={kisi.foto} alt={kisi.ad} onError={() => setFotoVar(false)} /> : <div className="foto-yer">{kisi.basHarfler}</div>}
             </div>
           </div>
           <h4 className="kucuk-baslik belir">{t.araclarBaslik}</h4>
