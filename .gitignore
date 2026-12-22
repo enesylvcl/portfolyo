@@ -1,0 +1,6 @@
+# npm paketleri (npm install ile yeniden kurulur)
+node_modules
+# derleme çıktısı (Vercel kendisi derler)
+dist
+# Vercel'in yerel ayar klasörü
+.vercel

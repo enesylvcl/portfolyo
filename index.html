@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr" data-tema="koyu">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- sekmedeki küçük simge -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- telefonda düzgün ölçeklensin -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- arama motorlarında görünen açıklama -->
+    <meta name="description" content="Uğur Enes Yalvaçlı - Bilgisayar Mühendisliği öğrencisi, yazılım geliştirici" />
+    <title>Uğur Enes Yalvaçlı</title>
+    <!-- sayfa açılmadan önce kayıtlı temayı uygula (beyaz parlama olmasın) -->
+    <script>
+      try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <!-- React uygulaması bu kutunun içine çizilir -->
+    <div id="root"></div>
+    <!-- uygulamanın giriş dosyası -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
